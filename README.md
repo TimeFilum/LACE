@@ -99,12 +99,9 @@ reconciliation, evaluation, sensitivity runs, and tests.
 
 ## Paper
 
-E. Babai and K. Okamura. *Do Time-Series Foundation Models Agree Across Temporal
-Resolutions? Cross-Resolution Reliability and Structural Alignment with LACE.*
-Manuscript submitted to **Forecasting**.
+Eilaf M. A. Babai and Koji Okamura. *Do Time-Series Foundation Models Agree Across Temporal Resolutions? Cross-Resolution Reliability and Structural Alignment with LACE.* **Forecasting**, 2026, 8(6), 121.
 
-The MDPI DOI and final bibliographic details will be added soon. See [CITATION.cff](CITATION.cff)
-and [CITATION.bib](CITATION.bib). 
+[Read the paper](https://doi.org/10.3390/forecast8060121) · [BibTeX](CITATION.bib)
 
 ## License
 

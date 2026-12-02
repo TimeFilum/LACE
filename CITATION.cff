@@ -1,25 +1,28 @@
 cff-version: 1.2.0
-message: >-
-  If you use LACE, please cite the accompanying manuscript.
-title: Do Time-Series Foundation Models Agree Across Temporal Resolutions? Cross-Resolution Reliability and Structural Alignment with LACE
+message: "If you use LACE, please cite the accompanying paper."
+title: LACE
 type: software
 authors:
   - family-names: Babai
-    given-names: E.
+    given-names: Eilaf M. A.
   - family-names: Okamura
-    given-names: K.
+    given-names: Koji
 repository-code: https://github.com/TimeFilum/LACE
 license: MIT
 preferred-citation:
-  type: unpublished
+  type: article
   authors:
     - family-names: Babai
-      given-names: E.
+      given-names: Eilaf M. A.
     - family-names: Okamura
-      given-names: K.
+      given-names: Koji
   title: >-
     Do Time-Series Foundation Models Agree Across Temporal Resolutions?
     Cross-Resolution Reliability and Structural Alignment with LACE
+  journal: Forecasting
   year: 2026
-  notes: >-
-    Manuscript submitted to Forecasting.
+  volume: "8"
+  issue: "6"
+  start: "121"
+  doi: 10.3390/forecast8060121
+  url: https://doi.org/10.3390/forecast8060121
